@@ -3,8 +3,8 @@
     {
       "type": "bitmap",
       "file": "basaltsmp:font/media.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 11,
+      "height": 12,
       "chars": ["\uE001"]
     }
   ]
