@@ -1,0 +1,96 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "valentine",
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:broken",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "basalt:item/valentine_elytra"
+     },
+     "on_true": {
+      "type": "minecraft:model",
+      "model": "basalt:item/valentine_elytra_broken"
+     }
+    }
+   },
+   {
+    "when": "easter",
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:broken",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "basalt:item/easter_elytra"
+     },
+     "on_true": {
+      "type": "minecraft:model",
+      "model": "basalt:item/easter_elytra_broken"
+     }
+    }
+   },
+   {
+    "when": "summer",
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:broken",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "basalt:item/summer_elytra"
+     },
+     "on_true": {
+      "type": "minecraft:model",
+      "model": "basalt:item/summer_elytra_broken"
+     }
+    }
+   },
+   {
+    "when": "halloween",
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:broken",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "basalt:item/halloween_elytra"
+     },
+     "on_true": {
+      "type": "minecraft:model",
+      "model": "basalt:item/halloween_elytra_broken"
+     }
+    }
+   },
+   {
+    "when": "christmas",
+    "model": {
+     "type": "minecraft:condition",
+     "property": "minecraft:broken",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "basalt:item/christmas_elytra"
+     },
+     "on_true": {
+      "type": "minecraft:model",
+      "model": "basalt:item/christmas_elytra_broken"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:condition",
+   "on_false": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/elytra"
+   },
+   "on_true": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/elytra_broken"
+   },
+   "property": "minecraft:broken"
+  }
+ }
+}

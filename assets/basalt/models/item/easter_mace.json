@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld_mace",
+ "textures": {
+  "layer0": "basalt:item/easter_mace"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "valentine",
+    "model": {
+     "type": "minecraft:model",
+     "model": "basalt:item/valentine_mace"
+    }
+   },
+   {
+    "when": "easter",
+    "model": {
+     "type": "minecraft:model",
+     "model": "basalt:item/easter_mace"
+    }
+   },
+   {
+    "when": "summer",
+    "model": {
+     "type": "minecraft:model",
+     "model": "basalt:item/summer_mace"
+    }
+   },
+   {
+    "when": "halloween",
+    "model": {
+     "type": "minecraft:model",
+     "model": "basalt:item/halloween_mace"
+    }
+   },
+   {
+    "when": "christmas",
+    "model": {
+     "type": "minecraft:model",
+     "model": "basalt:item/christmas_mace"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/mace"
+  }
+ }
+}
